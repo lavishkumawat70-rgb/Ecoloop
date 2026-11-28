@@ -1,1 +1,4 @@
-
+SUPABASE_URL=https://jiqytnnschdipczkoeiu.supabase.co
+SUPABASE_PUBLISHABLE_KEY=sb_publishable_BS6CaxsFM_gyKlp4Xv8v6A_f8FAkwqO
+SUPABASE_SECRET_KEY=sb_secret_SXNbQcsQ35Z1FCFz2A0gHQ_AXnkv1Ly
+SUPABASE_JWKS_URL=https://jiqytnnschdipczkoeiu.supabase.co/auth/v1/.well-known/jwks.json
